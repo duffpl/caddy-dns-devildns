@@ -1,0 +1,4 @@
+# Built Caddy binaries from local xcaddy runs
+/caddy
+/caddy-devildns
+buildenv_*/
